@@ -6,7 +6,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git url: 'https://github.com/Re1ncarnat10/app-python-ops/tree/main', branch: 'main'
+                git url: 'https://github.com/Re1ncarnat10/app-python-ops.git', branch: 'main'
             }
         }
 
