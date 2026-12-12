@@ -6,7 +6,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git url: 'TWOJ_ADRES_REPO', branch: 'main'
+                git url: 'https://github.com/Re1ncarnat10/app-python-ops/tree/main', branch: 'main'
             }
         }
 
